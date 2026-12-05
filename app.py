@@ -162,12 +162,7 @@ if "original" not in st.session_state:
 
 with st.sidebar:
     st.markdown("### ⚙️ Settings")
-    num_paraphrases = st.slider("Number of Paraphrases", 1, 5, 3)
-    max_sim = st.slider(
-        "Max similarity to original", 0.5, 0.95, 0.9, 0.05,
-        help="Lower = outputs must differ more from your sentence. "
-             "If you get too few results, increase it.",
-    )
+    num_paraphrases = st.slider("Number of Paraphrases", 1, 3, 3)
 
     st.markdown("---")
     st.markdown("### 💡 Example Sentences")
@@ -215,7 +210,6 @@ if generate_clicked:
             st.session_state.results = generate_paraphrase(
                 input_sentence.strip(), model, tokenizer, device,
                 max_outputs=num_paraphrases,
-                max_order_sim=max_sim,
             )
         st.session_state.input_text = input_sentence
         st.session_state.original = input_sentence.strip()
@@ -227,8 +221,7 @@ if st.session_state.results is not None and st.session_state.original:
         unsafe_allow_html=True,
     )
     if not st.session_state.results:
-        st.info("No good paraphrase found for this sentence. Try a longer sentence, "
-                "or increase 'Max similarity to original' in the sidebar.")
+        st.info("No good paraphrase found for this sentence. Try a longer or different sentence.")
     else:
         cols = st.columns(2)
         for i, para in enumerate(st.session_state.results, 1):
