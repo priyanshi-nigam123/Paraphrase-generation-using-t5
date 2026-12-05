@@ -46,7 +46,8 @@ Rewriting a sentence without changing its meaning is useful for writing assistan
 
 The best checkpoint (epoch 2, validation loss 0.594) was kept.
 
-![Training results](images/training.png)
+<img width="1213" height="309" alt="image" src="https://github.com/user-attachments/assets/b4878e99-0ded-40a7-8cd6-8f37d51c05eb" />
+
 
 ### 3. Generation
 For each input sentence the app:
@@ -59,11 +60,11 @@ For each input sentence the app:
 
 | Metric | Score |
 |---|---|
-| BLEU | TODO |
-| ROUGE-1 | TODO |
-| ROUGE-2 | TODO |
-| ROUGE-L | TODO |
-| Copy rate (output equals input) | TODO |
+| BLEU | 51.31 |
+| ROUGE-1 | 0.92 |
+| ROUGE-2 | 0.68 |
+| ROUGE-L | 074 |
+| Copy rate (output equals input) | 26% |
 
 *Evaluated on 100 held-out PAWS test pairs.*
 
@@ -82,8 +83,8 @@ Python, PyTorch, Hugging Face Transformers, Hugging Face Datasets, Streamlit, Go
 ## Run locally
 
 ```bash
-git clone https://github.com/TODO-username/TODO-repo-name.git
-cd TODO-repo-name
+git clone https://github.com/priyanshi-nigam123/Paraphrase-generation-using-t5
+cd Paraphrase-generation-using-t5
 pip install -r requirements.txt
 streamlit run app.py
 ```
@@ -93,10 +94,10 @@ The model is downloaded automatically from Hugging Face on first run (about 900 
 ## Project structure
 
 ```
-├── app.py                                   # Streamlit app
+├── app.py                                  
 ├── requirements.txt
-├── Paraphrase_generation_using_t5.ipynb     # Training and evaluation notebook
-└── images/                                  # Screenshots used in this README
+├── Paraphrase_generation_using_t5.ipynb    
+└── images/                                 
 ```
 
 ## Limitations
