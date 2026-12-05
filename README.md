@@ -63,7 +63,7 @@ For each input sentence the app:
 | BLEU | 51.31 |
 | ROUGE-1 | 0.92 |
 | ROUGE-2 | 0.68 |
-| ROUGE-L | 074 |
+| ROUGE-L | 0.74 |
 | Copy rate (output equals input) | 26% |
 
 *Evaluated on 100 held-out PAWS test pairs.*
